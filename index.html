@@ -39,7 +39,7 @@ header{background:var(--paper);border-bottom:1px solid var(--line);position:stic
 .identity{gap:11px;font:400 29px/1 var(--serif);letter-spacing:-.055em;white-space:nowrap}
 .seal{height:64px;width:64px;display:block;overflow:hidden;flex:none}
 .seal img{width:135%;max-width:none;margin:-17.5%;mix-blend-mode:multiply}
-nav{gap:clamp(17px,1.62vw,32px);font-size:clamp(13px,1.03vw,15px);font-weight:700}
+nav{gap:clamp(16px,1.3vw,25px);font-size:clamp(13px,1.03vw,15px);font-weight:700}
 nav a{position:relative;padding:11px 0;white-space:nowrap}
 nav a[aria-current]:not(.contact){color:var(--red)}
 nav a[aria-current]:not(.contact)::after{content:"";position:absolute;bottom:3px;left:0;right:0;height:2px;background:var(--red)}
@@ -100,15 +100,27 @@ nav a:hover,.inline:hover,.foot a:hover{color:var(--red)}
 .rowbox:last-child{border-bottom:1px solid #c9c8bc}
 .rowbox h3{font-size:25px}
 .rowbox p{font-size:16px;margin-top:8px}
-.teamgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.director{display:grid;grid-template-columns:31% auto;gap:5%;align-items:center;padding-bottom:45px;margin-bottom:45px;border-bottom:1px solid var(--line)}
-.avatar{background:#e7eae2;aspect-ratio:1.45;width:100%;display:grid;place-items:center;border-radius:9px;overflow:hidden;position:relative}
-.avatar img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:50% 35%}
-.avatar .icon{height:39%;width:39%;color:#83998c;stroke-width:1}
-.member:nth-child(2) .avatar{background:#f2e5d8}.member:nth-child(3) .avatar{background:#e4eaec}
-.member .meta{margin:21px 0 6px}
-.member h3,.director h2{margin:0 0 9px}
-.member p{font-size:16px}
+.speakers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.speaker-card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,2.6vw,40px);display:grid;grid-template-columns:30% 1fr;align-items:center;gap:26px;grid-template-rows:1fr auto}
+.portrait{aspect-ratio:4/5;overflow:hidden;background:#e5ece5;border-radius:9px;position:relative}
+.portrait img,.portrait-placeholder{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.portrait-placeholder{display:flex;align-items:center;justify-content:center;gap:10px;flex-direction:column;text-align:center;font-size:13px;color:#43635a}
+.portrait-placeholder .icon{height:40%;width:46%;stroke-width:1;color:#789487}
+.speaker-card:nth-child(even) .portrait-placeholder{background:#f4e8dc;color:#774f3f}
+.speaker-card:nth-child(even) .portrait-placeholder .icon{color:#ab8069}
+.speaker-info h2{font-size:clamp(27px,2.4vw,37px)}
+.speaker-info p{font-size:16px;line-height:1.5}
+.session-info{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;height:100%;border-top:1px solid var(--line);padding-top:23px}
+.session-info .meta{margin-bottom:9px}
+.session-info h3{font-size:24px;padding-bottom:21px}
+.session-info .inline{margin-top:auto}
+.report{margin-top:20px;display:flex;align-items:center;gap:14px;border:1px solid var(--line);background:var(--white);padding:21px 25px;border-radius:10px}
+.report>.icon{color:var(--red);width:25px;height:25px}
+.report h4{margin-right:auto}
+@media(max-width:1080px){
+ .speaker-card{grid-template-columns:1fr;text-align:center;justify-items:center;align-items:start;grid-template-rows:auto 1fr auto;gap:20px}
+ .portrait{width:150px}.session-info{width:100%;align-items:center}
+}
 .pill{display:inline-block;font-size:13px;letter-spacing:.03em;color:var(--red);background:#f4e6d6;padding:7px 14px;border-radius:24px;font-weight:700}
 .stages{padding-left:1.3em;margin-bottom:0;color:var(--muted)}
 .stages li{padding:5px 0 5px 7px}
@@ -185,11 +197,11 @@ footer{padding:56px 0 26px;background:#efece2;border-top:1px solid var(--line)}
 .backup{justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:43px;border-top:1px solid #cccabe;padding-top:21px}
 .backup a{text-decoration:underline;text-underline-offset:3px}
 [id]{scroll-margin-top:112px}
-@media(max-width:1300px){
- .bar{gap:16px;width:95%}nav{gap:15px;font-size:13px}.identity{font-size:26px;gap:8px}.seal{width:56px;height:56px}.contact{padding:13px 15px}
+@media(max-width:1410px){
+ .bar{gap:16px;width:95%}nav{gap:13px;font-size:13px}.identity{font-size:26px;gap:8px}.seal{width:56px;height:56px}.contact{padding:13px 15px}
  .hero .actions{gap:18px}.hero .button,.hero .inline{font-size:15px}.button{padding-inline:18px}
 }
-@media(max-width:1160px){
+@media(max-width:1250px){
  .bar{width:88%;height:80px}.menu{display:inline-flex;align-items:center;gap:11px;font-size:15px;font-weight:700}
  .menu .icon{width:23px;height:23px}
  nav{display:none;position:absolute;background:var(--paper);left:0;right:0;top:100%;max-height:78dvh;overflow:auto;box-shadow:0 14px 20px #15322c15;padding:8px 6% 24px}
@@ -207,7 +219,7 @@ footer{padding:56px 0 26px;background:#efece2;border-top:1px solid var(--line)}
  .split{gap:5%}.grid{grid-template-columns:1fr}.grid .box>.icon{margin-bottom:16px}
  .service{grid-template-columns:40px 1fr}.service .box{grid-column:2}
  .workshop{grid-template-columns:32% 1fr;gap:5%}
- .teamgrid{gap:14px}.photogrid{gap:18px}
+ .speakers{gap:14px}.photogrid{gap:18px}
 }
 @media(max-width:700px){
  body{font-size:16px}.bar{height:73px}.identity{font-size:25px}.seal{width:51px;height:51px}
@@ -221,9 +233,9 @@ footer{padding:56px 0 26px;background:#efece2;border-top:1px solid var(--line)}
  .board article .eyebrow{margin-bottom:10px}
  .notices{padding:9px 23px}.notice{gap:9px;grid-template-columns:1fr 29px;padding:18px 0}
  .round{width:29px;height:29px;font-size:14px}.notice strong{font-size:16px}.notice .tag{font-size:10px}
- .split,.columns,.teamgrid,.director,.workshop,.photogrid,.foot{grid-template-columns:1fr;gap:25px}
- .teamgrid{gap:32px}.member .meta{margin-top:16px}
- .director{gap:20px}.director .avatar{aspect-ratio:1.7}
+ .split,.columns,.speakers,.workshop,.photogrid,.foot{grid-template-columns:1fr;gap:25px}
+ .report{display:grid;grid-template-columns:auto 1fr;padding:17px 19px;gap:5px 12px}
+ .report .small,.report .inline{grid-column:2}.report h4{font-size:21px}
  .service{grid-template-columns:1fr;gap:18px}.service .box{grid-column:1}
  .flex{align-items:start;flex-direction:column;gap:17px;margin-bottom:25px}
  .workshop .poster{max-width:290px;margin:auto}.photogrid .poster{max-width:350px;margin:auto}
@@ -238,9 +250,9 @@ footer{padding:56px 0 26px;background:#efece2;border-top:1px solid var(--line)}
 @media(max-width:405px){.hero .button,.hero .inline{font-size:13px;gap:6px}.hero .actions{gap:14px}.hero .button{padding:15px 12px}.wrap,.bar{width:90%}.button,.inline{font-size:14px}}
 </style></head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="i-up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol><symbol id="i-notice" viewBox="0 0 24 24"><path d="M3 9h6l12-5v15L9 14H3ZM9 9v5m-5 0 2 7h4l-2-7"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1ZM12 6v15M5 10h4m6 0h4"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 16 18 2l4 4L8 20l-6 2ZM15 5l4 4M4 16l4 4M14 21h8"/></symbol><symbol id="i-people" viewBox="0 0 24 24"><path d="M14 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM2 21v-2c0-8 16-8 16 0v2M17 4q6 3 0 7m1 3q4 1 4 6"/></symbol><symbol id="i-person" viewBox="0 0 24 24"><path d="M17 7a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM3 22c0-10 18-10 18 0"/></symbol><symbol id="i-zoom" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6M7 10h6m-3-3v6"/></symbol><symbol id="i-photo" viewBox="0 0 24 24"><path d="M2 4h20v16H2ZM2 17l6-6 5 5 3-3 6 6M18 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></symbol><symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 5c-5 0-8 4-8 9v5h7v-7H6q0-3 4-4ZM22 5c-5 0-8 4-8 9v5h7v-7h-3q0-3 4-4Z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 2H4a2 2 0 0 0-2 2c.3 9 9 17.7 18 18a2 2 0 0 0 2-2v-3l-5-2-3 2a17 17 0 0 1-7-7l2-3-2-5Z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 5h20v14H2ZM2 5l10 8L22 5"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 17C-2 9 5 2 12 2c5 0 10 3 10 9s-5 9-10 9q-3 0-5-1l-5 3ZM7 10h.1m4.9 0h.1m4.9 0h.1"/></symbol><symbol id="waves" viewBox="0 0 440 165"><g fill="none" stroke="currentColor" stroke-width=".9"><path d="M-10 40 Q130 155 232 74 T460 34"/><path d="M-10 46 Q130 159 232 79 T460 41"/><path d="M-10 52 Q130 163 232 84 T460 48"/><path d="M-10 58 Q130 167 232 89 T460 55"/><path d="M-10 64 Q130 171 232 94 T460 62"/><path d="M-10 70 Q130 175 232 99 T460 69"/><path d="M-10 76 Q130 179 232 104 T460 76"/><path d="M-10 82 Q130 183 232 109 T460 83"/><path d="M-10 88 Q130 187 232 114 T460 90"/><path d="M-10 94 Q130 191 232 119 T460 97"/><path d="M-10 100 Q130 195 232 124 T460 104"/><path d="M-10 106 Q130 199 232 129 T460 111"/><path d="M-10 112 Q130 203 232 134 T460 118"/><path d="M-10 118 Q130 207 232 139 T460 125"/><path d="M-10 124 Q130 211 232 144 T460 132"/><path d="M-10 130 Q130 215 232 149 T460 139"/><path d="M-10 136 Q130 219 232 154 T460 146"/><path d="M-10 142 Q130 223 232 159 T460 153"/><path d="M-10 148 Q130 227 232 164 T460 160"/><path d="M-10 154 Q130 231 232 169 T460 167"/></g></symbol></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="i-up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol><symbol id="i-notice" viewBox="0 0 24 24"><path d="M3 9h6l12-5v15L9 14H3ZM9 9v5m-5 0 2 7h4l-2-7"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1ZM12 6v15M5 10h4m6 0h4"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 16 18 2l4 4L8 20l-6 2ZM15 5l4 4M4 16l4 4M14 21h8"/></symbol><symbol id="i-people" viewBox="0 0 24 24"><path d="M14 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM2 21v-2c0-8 16-8 16 0v2M17 4q6 3 0 7m1 3q4 1 4 6"/></symbol><symbol id="i-person" viewBox="0 0 24 24"><path d="M17 7a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM3 22c0-10 18-10 18 0"/></symbol><symbol id="i-zoom" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6M7 10h6m-3-3v6"/></symbol><symbol id="i-report" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6M9 16h5"/></symbol><symbol id="i-photo" viewBox="0 0 24 24"><path d="M2 4h20v16H2ZM2 17l6-6 5 5 3-3 6 6M18 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></symbol><symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 5c-5 0-8 4-8 9v5h7v-7H6q0-3 4-4ZM22 5c-5 0-8 4-8 9v5h7v-7h-3q0-3 4-4Z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 2H4a2 2 0 0 0-2 2c.3 9 9 17.7 18 18a2 2 0 0 0 2-2v-3l-5-2-3 2a17 17 0 0 1-7-7l2-3-2-5Z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 5h20v14H2ZM2 5l10 8L22 5"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 17C-2 9 5 2 12 2c5 0 10 3 10 9s-5 9-10 9q-3 0-5-1l-5 3ZM7 10h.1m4.9 0h.1m4.9 0h.1"/></symbol><symbol id="waves" viewBox="0 0 440 165"><g fill="none" stroke="currentColor" stroke-width=".9"><path d="M-10 40 Q130 155 232 74 T460 34"/><path d="M-10 46 Q130 159 232 79 T460 41"/><path d="M-10 52 Q130 163 232 84 T460 48"/><path d="M-10 58 Q130 167 232 89 T460 55"/><path d="M-10 64 Q130 171 232 94 T460 62"/><path d="M-10 70 Q130 175 232 99 T460 69"/><path d="M-10 76 Q130 179 232 104 T460 76"/><path d="M-10 82 Q130 183 232 109 T460 83"/><path d="M-10 88 Q130 187 232 114 T460 90"/><path d="M-10 94 Q130 191 232 119 T460 97"/><path d="M-10 100 Q130 195 232 124 T460 104"/><path d="M-10 106 Q130 199 232 129 T460 111"/><path d="M-10 112 Q130 203 232 134 T460 118"/><path d="M-10 118 Q130 207 232 139 T460 125"/><path d="M-10 124 Q130 211 232 144 T460 132"/><path d="M-10 130 Q130 215 232 149 T460 139"/><path d="M-10 136 Q130 219 232 154 T460 146"/><path d="M-10 142 Q130 223 232 159 T460 153"/><path d="M-10 148 Q130 227 232 164 T460 160"/><path d="M-10 154 Q130 231 232 169 T460 167"/></g></symbol></svg>
 <a href="#main" class="skip">Skip to content</a>
-<header><div class="bar"><a class="identity" href="#home" aria-label="Kalp Shodh home"><span class="seal"><img src="assets/kalpshodh-logo.jpg" alt=""></span>Kalp Shodh</a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button><nav id="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#vision">Vision</a><a href="#team">Team</a><a href="#internship">Research internship</a><a href="#workshops">Workshops</a><a href="#photos">Photos</a><a href="#testimonials">Testimonials</a><a href="#assistance">Research assistance</a><a href="#journals">Journals</a><a class="contact" href="#contact">Contact <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></nav></div></header>
+<header><div class="bar"><a class="identity" href="#home" aria-label="Kalp Shodh home"><span class="seal"><img src="assets/kalpshodh-logo.jpg" alt=""></span>Kalp Shodh</a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button><nav id="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#vision">Vision</a><a href="#resource-persons">Resource Persons</a><a href="#internship">Research internship</a><a href="#workshops">Workshops</a><a href="#photos">Photos</a><a href="#testimonials">Testimonials</a><a href="#assistance">Research assistance</a><a href="#journals">Journals</a><a class="contact" href="#contact">Contact <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></nav></div></header>
 <main id="main" tabindex="-1"><noscript><div class="wrap section"><h1>Kalp Shodh</h1><p>Enable JavaScript to explore the full site or email <a href="mailto:kalpshodhofficial@gmail.com">kalpshodhofficial@gmail.com</a>.</p></div></noscript></main>
 <template id="landing"><section class="hero wrap">
 <div><div class="eyebrow">Research &amp; academic development</div>
@@ -252,7 +264,7 @@ footer{padding:56px 0 26px;background:#efece2;border-top:1px solid var(--line)}
 <section class="board wrap" aria-labelledby="notice-title"><article><div class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-notice"/></svg> Updates</div><h2 id="notice-title">Notice board</h2><svg class="orbit" aria-hidden="true" viewBox="0 0 440 165"><use href="#waves"/></svg></article><div id="notices" class="notices"></div></section>
 <section class="section wrap"><div class="flex"><div><div class="eyebrow">Explore Kalp Shodh</div><h2>Research and learning</h2></div><a class="inline" href="#vision">Our vision <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><div class="grid"><article class="box"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><h3>Research internship</h3><p>Prepare for research experience and check for the next call for applications.</p><a class="inline" href="#internship">Internship details <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article><article class="box"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><h3>Research assistance</h3><p>Discuss a study design or get feedback on the quality of a manuscript.</p><a class="inline" href="#assistance">Explore support <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article><article class="box"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg><h3>Our workshops</h3><p>Revisit sessions on research questions, methods and journal publication.</p><a class="inline" href="#workshops">Browse workshops <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article></div></section></template>
 <footer><div class="wrap"><div class="foot"><div><a class="identity" href="#home" aria-label="Kalp Shodh home"><span class="seal"><img src="assets/kalpshodh-logo.jpg" alt=""></span>Kalp Shodh</a><p>Discover knowledge, inspire change.</p></div>
-<div><b>Kalp Shodh</b><a href="#vision">Vision</a><a href="#team">Team</a><a href="#photos">Photos</a><a href="#testimonials">Testimonials</a></div>
+<div><b>Kalp Shodh</b><a href="#vision">Vision</a><a href="#resource-persons">Resource Persons</a><a href="#photos">Photos</a><a href="#testimonials">Testimonials</a></div>
 <div><b>Research</b><a href="#internship">Research internship</a><a href="#assistance">Research assistance</a><a href="#workshops">Workshops</a><a href="#journals">Journals</a><a href="#assistance/resources">Resources</a></div>
 <div id="footer-contact"></div></div>
 <div class="backup"><span>© 2026 Kalp Shodh</span><span>An initiative of <a href="https://kalpswasneha.org/">Kalp Swasneha Foundation ↗</a></span></div></div></footer>
@@ -263,8 +275,8 @@ const q=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=n=>'<svg class="icon" aria-hidden="true"><use href="#i-'+n+'"/></svg>';
 const link=(path,text,style='inline',arrow='arrow')=>'<a class="'+style+'" href="#'+path+'">'+text+icon(arrow)+'</a>';
-const pages={home:'Home',vision:'Vision',team:'Team',internship:'Research internship',workshops:'Workshops',photos:'Photos',testimonials:'Testimonials',assistance:'Research assistance',journals:'Journals',contact:'Contact'};
-const aliases={internships:'internship',support:'assistance',resources:'assistance',gallery:'photos','research-internship':'internship','research-assistance':'assistance'};
+const pages={home:'Home',vision:'Vision','resource-persons':'Resource Persons',internship:'Research internship',workshops:'Workshops',photos:'Photos',testimonials:'Testimonials',assistance:'Research assistance',journals:'Journals',contact:'Contact'};
+const aliases={team:'resource-persons',internships:'internship',support:'assistance',resources:'assistance',gallery:'photos','research-internship':'internship','research-assistance':'assistance'};
 const nav=q('nav'),menu=q('.menu'),main=q('main'),viewer=q('dialog');
 const art='<img class="art" width="1536" src="assets/library.webp" alt="Engraved illustration of an open book, spectacles and a quill beside a stack of books">';
 const orbit='<svg class="orbit" aria-hidden="true" viewBox="0 0 440 165"><use href="#waves"/></svg>';
@@ -287,21 +299,26 @@ function drawNotices(){
 views.vision=()=>intro('Our vision','Discover knowledge.<br><em>Inspire change.</em>','We want researchers to feel confident asking difficult questions, choosing methods they can defend and sharing findings that others can use.')+
 section('<div class="split centered"><div>'+art+'</div><div><h2>Research that others can build on</h2><p>Kalp Shodh brings students, research scholars and faculty together to work through the decisions behind a study. Our focus is on psychology and the social sciences.</p><p>We want a student planning a first dissertation and a researcher revising a journal article to leave with a clearer next step and the reasons behind it.</p>'+action('workshops','Explore our workshops')+'</div></div>')+
 section('<div class="grid">'+box('book','Learn by doing','Work on a question, compare possible designs and practise explaining your choices.')+box('pen','Write transparently','Make the connection between evidence and conclusions clear. Give proper credit and report limitations.')+box('people','Share knowledge','Bring researchers from different stages and disciplines into conversation through workshops and journals.')+'</div>');
-function profile(t,i){
- const photo=t.photo?'<img alt="'+esc(t.name)+'" src="'+esc(t.photo)+'">':icon('person');
- return '<article class="'+(i?'member':'director')+'"><div class="avatar">'+photo+'</div><div><div class="meta">'+esc(t.role)+(i?' · 0'+i:'')+'</div><h3>'+esc(t.name||'To be announced')+'</h3>'+(t.bio?'<p>'+esc(t.bio)+'</p>':'')+'</div></article>';
+function speakerProfile(w){
+ const photo=w.speakerPhoto?'<img src="'+esc(w.speakerPhoto)+'" alt="'+esc(w.speaker)+'">':'<span class="portrait-placeholder">'+icon('person')+'<span>Photo coming soon</span></span>';
+ return '<article class="speaker-card"><div class="portrait">'+photo+'</div><div class="speaker-info"><h2>'+esc(w.speaker)+'</h2><p>'+esc(w.affiliation)+'</p></div><div class="session-info"><div class="meta">'+esc(w.date)+'</div><h3>'+esc(w.title)+'</h3>'+link('photos/'+w.id,'View workshop gallery')+'</div></article>';
 }
-views.team=()=>intro('People','Our <em>team</em>','Meet the people behind Kalp Shodh. Profiles will appear here as appointments are announced.')+
-section(profile(data.team[0],0)+'<div class="teamgrid">'+data.team.slice(1).map((t,i)=>profile(t,i+1)).join('')+'</div>')+
-section('<h2>Get in touch with the team</h2>'+action('contact','Contact Kalp Shodh'));
+views['resource-persons']=()=>intro('Past workshops','Resource <em>Persons</em>','Meet the researchers who led our workshops on study design and journal publication.')+
+section('<div class="speakers">'+data.workshops.map(speakerProfile).join('')+'</div>');
 views.internship=()=>intro('Learning opportunities','Research <em>internship</em>','Explore how researchers move from a first question to a study plan, a reading list and a clear account of their findings.')+
 section('<div class="split"><div><div class="eyebrow">Application status</div><h2>'+esc(data.internshipStatus)+'</h2><p>'+esc(data.internshipInfo)+'</p><div class="actions">'+(/^https:\/\//.test(data.internshipLink)?ext(data.internshipLink,'Apply for an internship','button'):link('contact/internship','Enquire about internships','button'))+'</div></div><div class="box"><h3>Preparing for an internship</h3><p>Use these prompts to describe the work you would like to explore.</p><ol class="stages"><li>Choose a topic and describe a question you would like to investigate.</li><li>Read two related studies. What did their methods help you understand?</li><li>Identify a skill you want to practise, such as reviewing literature or interpreting results.</li></ol>'+link('assistance/resources','Open research checklists')+'</div></div>');
 const poster=w=>'<button class="poster" data-img="'+esc(w.poster)+'" data-caption="'+esc(w.title)+' · '+esc(w.date)+'" aria-label="Enlarge poster for '+esc(w.title)+'"><img src="'+esc(w.poster)+'" alt="'+esc(w.title)+' workshop poster"><span class="round">'+icon('zoom')+'</span></button>';
 views.workshops=()=>intro('Workshop archive','Past <em>workshops</em>','Explore the two-day online programmes on research design and journal publication. Registration has closed for both events.')+
 section(data.workshops.map(w=>'<article class="workshop">'+poster(w)+'<div><div class="meta">'+esc(w.date)+' · Online</div><h2>'+esc(w.title)+'</h2><p>'+esc(w.subtitle)+'</p><p class="speaker">'+esc(w.speaker)+'<small>'+esc(w.affiliation)+'</small></p>'+w.days.map((d,i)=>'<details><summary>Day '+(i+1)+' · '+esc(d.title)+'</summary><p>'+esc(d.text)+'</p></details>').join('')+'<div class="actions">'+link('photos/'+w.id,'View gallery')+link('contact/workshops','Workshop enquiry')+'</div></div></article>').join(''));
 const shot=(d,i)=>d.screenshot?'<button class="shot" data-img="'+esc(d.screenshot)+'" data-caption="Day '+(i+1)+' · '+esc(d.title)+'"><img src="'+esc(d.screenshot)+'" alt="Session screenshot for '+esc(d.title)+'"><span class="round">'+icon('zoom')+'</span></button>':'<div class="shot">'+icon('photo')+'<b>Day '+(i+1)+' · '+esc(d.title)+'</b><span>Session screenshot coming soon</span></div>';
+function workshopReport(w){
+ const file=(w.report||'').trim();
+ const ready=/^(?:assets\/|https:\/\/)/i.test(file);
+ const status=ready?ext(file,'View report','inline'):'<span class="small">Report coming soon</span>';
+ return '<section class="report" aria-label="Workshop report for '+esc(w.title)+'">'+icon('report')+'<h4>Workshop report</h4>'+status+'</section>';
+}
 views.photos=(id)=>intro('Gallery','Workshop <em>photos</em>','Select a workshop to explore its poster and session gallery. Open an image to see it at full size.')+
-section('<div class="filters">'+[['','All workshops'],...data.workshops.map(w=>[w.id,w.short])].map(([k,t])=>'<button data-filter="'+k+'" aria-pressed="'+(id===k)+'">'+esc(t)+'</button>').join('')+'</div><div id="albums">'+data.workshops.map(w=>'<article class="photo-album" data-workshop="'+w.id+'" '+(id&&id!==w.id?'hidden':'')+'><div class="meta">'+esc(w.date)+'</div><h3>'+esc(w.title)+'</h3><div class="photogrid">'+poster(w)+'<div class="shots">'+w.days.map(shot).join('')+'</div></div></article>').join('')+'</div>');
+section('<div class="filters">'+[['','All workshops'],...data.workshops.map(w=>[w.id,w.short])].map(([k,t])=>'<button data-filter="'+k+'" aria-pressed="'+(id===k)+'">'+esc(t)+'</button>').join('')+'</div><div id="albums">'+data.workshops.map(w=>'<article class="photo-album" data-workshop="'+w.id+'" '+(id&&id!==w.id?'hidden':'')+'><div class="meta">'+esc(w.date)+'</div><h3>'+esc(w.title)+'</h3><div class="photogrid">'+poster(w)+'<div class="shots">'+w.days.map(shot).join('')+'</div></div>'+workshopReport(w)+'</article>').join('')+'</div>');
 views.testimonials=()=>intro('Workshop reflections','Participant <em>testimonials</em>','What changed in your research after a workshop? We welcome reflections from participants and publish comments with their permission.')+
 section('<div class="columns">'+data.workshops.map(w=>{const entries=data.testimonials.filter(t=>t.workshop===w.id);return '<article class="box">'+icon('quote')+'<div class="meta">'+esc(w.date)+'</div><h3>'+esc(w.title)+'</h3>'+(entries.length?entries.map(t=>'<div class="rowbox"><blockquote>“'+esc(t.quote)+'”</blockquote><cite>'+esc(t.name)+'</cite></div>').join(''):'<p>Participant reflections will appear here.</p>')+'<div class="actions">'+link('contact/'+w.id,'Share your experience')+'</div></article>'}).join('')+'</div>');
 const aids=[
