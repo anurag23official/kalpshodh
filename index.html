@@ -1,164 +1,132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kalp Swasneha Foundation</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalpshodh | Kalp Swasneha Foundation</title>
+<meta name="description" content="Explore research workshops, support, resources and internships with Kalpshodh, an initiative of Kalp Swasneha Foundation.">
+<link rel="canonical" href="https://kalpshodh.kalpswasneha.org/">
+<link rel="icon" href="assets/kalpshodh-logo.jpg">
 <style>
-* {
-    box-sizing: border-box;
-}
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f5f8fa;
-    color: #203746;
-}
+:root{--ink:#233b31;--green:#315c43;--paper:#f8f6ef;--line:#d9ddd1;--muted:#667267;--gold:#c28b47}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif;line-height:1.65}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}.bar{max-width:1320px;margin:auto;padding:20px 5%;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;gap:12px;align-items:center;font-size:16px;font-weight:700;line-height:1.3}.brand small{font-weight:400;display:block;font-size:12px;letter-spacing:3px;margin-top:4px}.mark{width:43px;height:43px;border:1px solid #aebaa7;border-radius:50%;display:grid;place-items:center;font-family:Georgia;font-size:29px;color:var(--green)}nav{display:flex;gap:24px;align-items:center;font-size:13px}nav a{padding:8px 0;border-bottom:2px solid transparent}nav a.active{border-color:var(--green)}.contactnav{border:1px solid var(--green);border-radius:4px;padding:9px 16px}.menu{display:none;background:none;border:1px solid var(--line);padding:6px 12px}.wrap{max-width:1200px;margin:auto;padding:0 5%}.eyebrow{font-size:11px;letter-spacing:2.4px;font-weight:700;text-transform:uppercase;color:var(--green)}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:18px 0}h1{font-size:clamp(45px,5.8vw,78px);letter-spacing:-2.8px}h2{font-size:42px;letter-spacing:-1.2px}h3{font-size:29px}p{max-width:660px;color:var(--muted)}.hero{display:grid;grid-template-columns:1.13fr 1fr;gap:65px;align-items:center;padding-top:65px;padding-bottom:65px;min-height:610px}.hero p{font-size:16px;max-width:475px}.accent{font-style:italic;color:#58815a}.actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:29px}.btn{display:inline-block;border:1px solid var(--green);background:var(--green);color:white;padding:13px 23px;border-radius:3px;font-size:13px}.textlink{font-size:13px;border-bottom:1px solid #a4b09f;padding:5px 0}.art{position:relative;aspect-ratio:1/1.05;border-radius:48% 48% 5px 5px;background:#e6eadb;overflow:hidden;display:grid;place-items:center}.art svg{width:100%;height:100%}.artlabel{position:absolute;bottom:25px;left:0;right:0;text-align:center;font-size:10px;letter-spacing:3px;color:#405b42}.ribbon{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:19px 5%;display:flex;justify-content:center;gap:50px;font-size:12px;color:var(--muted)}.dot{color:var(--gold)}.section{padding-top:70px;padding-bottom:75px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:32px}.sectionhead p{max-width:355px;font-size:14px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}.card{padding:35px;border:1px solid var(--line);border-radius:5px;background:#edf0e5}.card:nth-child(2){background:#f0eadd}.card .number{font-family:Georgia;font-style:italic;color:#82947b;font-size:21px}.card p{font-size:14px;min-height:68px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.tags span{font-size:10px;border:1px solid #c8cebd;padding:5px 10px;border-radius:20px}.card a{font-size:13px;font-weight:bold;display:flex;justify-content:space-between;border-top:1px solid #cdd2c2;padding-top:20px}.belief{background:#263e32;color:#f9f6eb;padding:60px;text-align:center;border-radius:4px}.belief h2{max-width:760px;margin:20px auto;font-size:39px}.belief p{margin:auto;color:#c3d0bf}.belief .eyebrow{color:#c4d3ac}.pageintro{padding-top:65px;padding-bottom:35px}.pageintro h1{font-size:60px}.contentgrid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.list{border-top:1px solid var(--line);padding:20px 0}.list h3{font-size:25px;margin:0 0 10px}.empty{border:1px dashed #aeb9a5;padding:55px;text-align:center;border-radius:5px;min-height:230px;background:#f0f1e8}.empty p{margin:12px auto}.empty .symbol{font-size:32px;color:#899a7b}.filters{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0 30px}.filter{background:transparent;border:1px solid #c4cdbb;padding:9px 18px;border-radius:24px;font-size:12px}.filter.selected{background:var(--green);color:white;border-color:var(--green)}.contactbox{background:#e8ecdf;padding:35px;border-radius:4px}.note{font-size:13px}.footer{border-top:1px solid var(--line);margin-top:30px;padding:35px 0}.footerinner{display:flex;justify-content:space-between;gap:35px;font-size:12px}.footer p{margin:7px 0;max-width:380px}.footlinks{display:flex;gap:25px;align-items:start}.copyright{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.5px;color:var(--muted)}[hidden]{display:none!important}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}@media(max-width:900px){nav{gap:13px;font-size:12px}.bar{flex-wrap:wrap}.hero{gap:30px}h1{font-size:57px}.ribbon{gap:22px}}@media(max-width:680px){.bar{padding:14px 6%}.menu{display:block}nav{display:none;flex-wrap:wrap;width:100%;padding-top:12px}nav.open{display:flex}.hero{grid-template-columns:1fr;padding-top:42px;gap:35px}.hero h1{font-size:53px}.art{max-width:420px;width:100%;margin:auto;aspect-ratio:1.2}.ribbon{gap:15px;flex-wrap:wrap;font-size:10px}.section{padding-top:45px;padding-bottom:45px}.sectionhead{display:block}.cards,.contentgrid{grid-template-columns:1fr}.card{padding:27px}.belief{padding:35px 22px}.belief h2{font-size:30px}h2{font-size:35px}.pageintro h1{font-size:43px;letter-spacing:-1px}.footerinner{flex-direction:column}.empty{padding:35px 20px}.footlinks{flex-wrap:wrap}.pageintro{padding-top:40px}}
 
-header {
-    background: #123c45;
-    padding: 24px;
-    text-align: center;
-    color: white;
-}
+body{padding-bottom:85px}nav{gap:18px}.noticeboard{margin-top:34px;margin-bottom:35px;border:1px solid var(--line);border-left:4px solid var(--gold);background:#fffdf7;border-radius:4px;padding:28px 32px}.noticeboard h2{font-size:29px;margin:7px 0 15px}.noticeboard p{margin:8px 0;font-size:14px}.noticefoot{display:flex;gap:25px;flex-wrap:wrap;margin-top:18px}.booking-float{position:fixed;right:24px;bottom:22px;z-index:20;background:var(--green);color:white;border:1px solid #7c957a;border-radius:40px;padding:13px 23px;box-shadow:0 5px 20px #233b3130;font-size:13px;line-height:1.4;text-align:left}.booking-float small{display:block;font-size:10px;opacity:.8;letter-spacing:1px}.research-tabs{display:flex;gap:10px;border-bottom:1px solid var(--line);padding-bottom:15px;flex-wrap:wrap}.research-tabs button{padding:12px 22px;border:1px solid var(--line);border-radius:4px;background:transparent;color:var(--ink)}.research-tabs button[aria-selected=true]{background:var(--green);color:white;border-color:var(--green)}.research-panel{padding:28px 0}.research-panel h3{margin-top:0}.research-panel li{color:var(--muted);margin-bottom:10px}.resource-list{display:grid;gap:15px}.resource-list details{background:#edf0e5;border:1px solid var(--line);border-radius:4px;padding:20px}.resource-list summary{cursor:pointer;font-weight:600}.resource-list details p{font-size:14px}dialog{max-width:510px;width:calc(100% - 36px);padding:32px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#172c22aa}dialog h2{font-size:31px}dialog p{font-size:14px}.dialogclose{float:right;border:0;background:transparent;color:var(--ink);font-size:24px;padding:0 6px}.booking-status{background:#e6eadb;padding:15px 18px;border-radius:4px;margin-top:20px}.booking-status strong{font-size:14px}@media(max-width:1080px){.bar{flex-wrap:wrap;gap:12px}nav{gap:17px;flex-wrap:wrap}}@media(max-width:680px){.noticeboard{padding:23px}.booking-float{right:15px;bottom:15px;padding:11px 20px}.research-tabs button{padding:10px 12px;font-size:13px}}
 
-header a {
-    color: white;
-    text-decoration: none;
-    font-size: 20px;
-    font-weight: bold;
-}
+.email-table{width:100%;border-collapse:collapse;font-size:14px;margin:24px 0}.email-table th,.email-table td{text-align:left;border-bottom:1px solid var(--line);padding:16px 12px;vertical-align:top}.email-table th{color:var(--green);font-size:12px}.email-table code{font-size:14px;overflow-wrap:anywhere}.pending{display:inline-block;background:#ece4cc;color:#655124;border-radius:20px;padding:4px 12px;font-size:11px}.email-hero{display:grid;grid-template-columns:1.2fr 1fr;gap:35px}.mail-login{padding:35px;border:1px solid var(--line);border-radius:5px;background:#e8ecdf}.mail-login button:disabled{cursor:not-allowed;opacity:.6}.mail-login h2{font-size:32px}.email-callout{padding:28px 32px;background:#edf0e5;border:1px solid var(--line);border-radius:5px;margin-bottom:35px}.email-callout h2{font-size:30px}.email-callout p{font-size:14px}.mail-steps li{padding:8px 0;color:var(--muted)}@media(min-width:1081px){nav{gap:13px;font-size:12px}.bar{gap:18px}}@media(max-width:680px){.email-hero{grid-template-columns:1fr}.email-table th,.email-table td{padding:12px 5px;font-size:12px}.email-table code{font-size:12px}.footlinks{gap:15px}.mail-login{padding:25px}}
 
-main {
-    min-height: 75vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 30px;
-}
+.bar{max-width:1400px;flex-wrap:wrap;gap:16px;padding-top:16px;padding-bottom:16px}.brand{flex-shrink:0}nav{width:100%;justify-content:space-between;gap:12px;font-size:12px;border-top:1px solid var(--line);padding-top:10px}.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.person{padding:28px;border:1px solid var(--line);border-radius:5px;background:#edf0e5}.person h2{font-size:25px;letter-spacing:-.4px}.person p{font-size:13px;margin-bottom:0}.avatar-placeholder{height:85px;width:85px;background:#dce3d2;border-radius:50%;display:grid;place-items:center;color:#78866b;margin-bottom:22px}.avatar-placeholder svg{width:44px;height:44px}.nomination{margin-top:45px;background:#f0eadd;border:1px solid #dcd3c0;border-radius:5px;padding:36px}.nomination h2{font-size:35px}.nomination p{font-size:14px}.internship-panel{padding:30px 0}.internship-panel h3{font-size:29px}.opportunity-status{background:#edf0e5;border:1px solid var(--line);padding:25px;border-radius:5px;margin:24px 0}.opportunity-status h3{font-size:25px;margin-top:15px}.two-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}.route-card{padding:30px;border:1px solid var(--line);border-radius:5px;background:#edf0e5}.route-card:nth-child(2){background:#f0eadd}.route-card p{font-size:14px}.route-card h2{font-size:30px}.scope-list{color:var(--muted);font-size:14px;padding-left:22px}.scope-list li{margin:9px 0}.section-short{padding-top:25px;padding-bottom:45px}@media(max-width:1100px){nav{justify-content:flex-start;gap:9px 19px}}@media(max-width:680px){.bar{gap:10px}.team-grid,.two-cols{grid-template-columns:1fr}.person{display:grid;grid-template-columns:65px 1fr;column-gap:20px;align-items:center}.avatar-placeholder{grid-row:span 3;width:65px;height:65px;margin:0}.person h2{margin:0}.person .eyebrow{font-size:9px}.nomination{padding:25px}nav{gap:5px 18px}.nomination h2{font-size:29px}}
 
-.container {
-    max-width: 850px;
-    background: white;
-    padding: 60px 35px;
-    border-radius: 20px;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
-}
+.location-footer{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center;padding:5px 0 35px;margin-bottom:30px;border-bottom:1px solid var(--line)}.location-footer h2{font-size:35px}.location-footer p{font-size:14px}.map-link{display:block;border:1px solid #c4ceb7;border-radius:8px;overflow:hidden;background:#e7ecde;position:relative}.map-link svg{display:block;width:100%;height:185px}.map-link .map-caption{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:15px 20px;background:#fffdf7;font-size:13px;font-weight:bold}.map-link:hover{border-color:var(--green);box-shadow:0 3px 12px #233b3114}.social-area{padding:28px 0 6px;border-top:1px solid var(--line);margin-top:25px}.social-area h2{font-size:25px;margin:0 0 10px}.social-area p{font-size:12px}.social-links{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.social-link{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:8px 13px;border-radius:25px;font-size:12px}.social-link:hover{background:#e8ecdf}.social-initial{width:21px;height:21px;border-radius:50%;background:#e1e8d8;display:grid;place-items:center;font-size:10px;font-weight:bold}.ngo-internship{border:1px solid var(--line);background:#e8ecdf;border-radius:5px;padding:32px;margin-bottom:25px}.ngo-internship h2{font-size:34px}.ngo-internship p{font-size:14px}.ngo-internship .opportunity-status{background:#f8f6ef;margin-bottom:0}@media(max-width:680px){.location-footer{grid-template-columns:1fr;gap:20px}.map-link svg{height:160px}.ngo-internship{padding:25px}.ngo-internship h2{font-size:28px}.footerinner{flex-direction:column}.social-link{padding:8px 11px}}
 
-h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(32px, 5vw, 52px);
-    color: var(--accent);
-}
+.brand-logo{width:60px;height:60px;object-fit:contain}.initiative-logo{width:110px;height:110px;object-fit:contain;float:right;margin:0 0 15px 20px}.focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.focus-card{padding:25px;border:1px solid var(--line);background:#edf0e5;border-radius:5px}.focus-card h3{font-size:25px;margin:0 0 14px}.focus-card p{font-size:14px;margin:0}.approach-strip{display:flex;gap:15px;flex-wrap:wrap;margin:35px 0}.approach-strip>div{flex:1;min-width:130px;border-top:1px solid var(--line);padding:17px 0}.approach-strip strong{display:block;font-family:Georgia;font-size:23px;font-weight:400;margin-top:10px}.photo-frame{height:205px;border:1px dashed #a8b59d;background:#e4e9db;border-radius:4px;margin-bottom:24px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:15px;color:#6b7c61}.photo-frame svg{width:65px;height:65px}.photo-frame span{font-size:11px;letter-spacing:1px}.person{display:block;padding:25px}.person h2{font-size:26px;line-height:1.2}.person p{font-size:13px;overflow-wrap:anywhere}.person p strong{font-size:11px;text-transform:uppercase;letter-spacing:1px}.person .experience{padding:12px;background:#dfe6d4;border-radius:4px;margin-top:18px;color:#315c43;font-weight:600}.testimonial-placeholder{border:1px dashed #abb79e;border-radius:5px;background:#f0f1e8;padding:30px;position:relative}.testimonial-placeholder h3{font-size:26px;margin-top:5px}.testimonial-placeholder p{font-size:14px}.quote-mark{font-family:Georgia;font-size:55px;color:#8c9d7c;line-height:1}.room-photo{width:100%;max-height:440px;object-fit:cover;border-radius:6px}.founder-box{display:grid;grid-template-columns:210px 1fr;gap:35px;margin:45px 0 10px;background:#f0eadd;padding:30px;border-radius:5px}.founder-box .photo-frame{height:240px;margin:0}.founder-box p{font-size:14px}.event-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.event-card{border:1px solid var(--line);border-radius:5px;padding:30px;background:#edf0e5}.event-card h2{font-size:33px}.event-card p{font-size:14px}.event-video{width:100%;max-width:340px;max-height:460px;display:block;background:#18251e;border-radius:5px;margin-top:24px}.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:25px 0 40px}.media-grid figure{margin:0;padding:15px;border:1px solid var(--line);border-radius:5px;background:#fffdf7}.media-grid img{width:100%;height:280px;object-fit:contain;display:block}.media-grid figcaption{font-size:14px;margin-top:14px}.media-grid small{color:var(--muted)}.rooms{grid-template-columns:1fr 1fr}.rooms img{height:350px;object-fit:cover}.contact-number{font-size:27px;color:var(--green)}address{font-style:normal;font-size:14px}#about-foundation{scroll-margin-top:170px}.booking-status p{margin:10px 0}.research-tabs{gap:8px}.research-tabs button{padding:11px 16px}.footerinner{flex-wrap:wrap}.footlinks{flex-wrap:wrap}a[href^="mailto:"]{overflow-wrap:anywhere}@media(max-width:850px){.focus-grid{grid-template-columns:1fr 1fr}.event-grid{grid-template-columns:1fr}.media-grid{grid-template-columns:1fr 1fr}.founder-box{grid-template-columns:170px 1fr}.team-grid{grid-template-columns:1fr 1fr}}@media(max-width:680px){.focus-grid,.team-grid,.media-grid,.rooms,.founder-box{grid-template-columns:1fr}.person{display:block}.photo-frame{height:240px}.founder-box .photo-frame{max-width:230px}.brand-logo{width:48px;height:48px}.initiative-logo{width:80px;height:80px}.initiative-logo+span{display:block}.pageintro h1{font-size:40px}.research-tabs button{padding:9px 11px;font-size:12px}.event-card{padding:23px}.media-grid img{height:auto;max-height:430px}.hero h1{font-size:49px}.contact-number{font-size:25px}#about-foundation{scroll-margin-top:90px}}
 
-p {
-    font-size: 18px;
-    line-height: 1.8;
-}
+/* Route-specific logo watermarks; decorative and non-interactive. */
+#main{position:relative;isolation:isolate}
+#main[data-page="home"]::before,#main[data-page="team"]::before,#main[data-page="happy-club"]::before,#main[data-page="kalpshodh"]::before{content:"";position:fixed;inset:155px 0 0;z-index:-1;pointer-events:none;background-image:url("assets/foundation-logo.png");background-repeat:no-repeat;background-position:center;background-size:min(76vw,660px);opacity:.085;mix-blend-mode:multiply}
+@media(max-width:680px){#main[data-page]::before{inset:85px 0 0;background-size:90vw}}
 
-.label {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    color: var(--accent);
-    font-weight: bold;
-}
+.hc-subnav{padding-top:28px;padding-bottom:25px;border-bottom:1px solid var(--line)}.hc-brand{display:flex;align-items:center;gap:14px;font-weight:700}.hc-brand img{width:64px;height:64px;object-fit:contain}.hc-brand small{display:block;font-size:11px;font-weight:400;color:var(--muted)}.hc-navlinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.hc-navlinks a{font-size:12px;border:1px solid var(--line);padding:8px 13px;border-radius:22px;background:#f8f6efd9}.hc-navlinks a[aria-current]{background:var(--green);color:white;border-color:var(--green)}.hc-hero{gap:35px}.hc-hero h1{font-size:clamp(42px,4.5vw,65px)}.hc-hero-art{text-align:center}.hc-hero-art img{width:90%;max-width:380px;mix-blend-mode:multiply}.hc-hero-art p{font-family:Georgia;font-size:25px;color:var(--green)}.hc-list{padding-left:22px;color:var(--muted)}.hc-list li{margin:14px 0}.hc-columns{columns:2;column-gap:50px}.hc-columns li{break-inside:avoid}.hc-space{margin-top:40px}.hc-footer{border-top:1px solid var(--line);padding:30px 0}.hc-footer h2{font-size:28px}.hc-footer p{font-size:13px}.focus-card h2{font-size:27px;letter-spacing:-.4px}.founder-box blockquote{margin:20px 0;border-left:3px solid var(--gold);padding-left:20px;font-family:Georgia;font-size:23px}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}@media(max-width:680px){.hc-columns{columns:1}.hc-navlinks{gap:7px}.hc-navlinks a{padding:8px 10px;font-size:11px}.hc-hero-art img{max-width:220px}.hc-hero{padding-top:35px}.hc-hero-art p{font-size:21px}}
 
-.button {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 15px 28px;
-    background: var(--accent);
-    color: white;
-    border-radius: 8px;
-    text-decoration: none;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    background: #123c45;
-    color: white;
-}
+.person .photo-frame{height:280px}.member-photo{height:280px;overflow:hidden;border-radius:5px;margin-bottom:24px;background:#e4e9db;position:relative}
+.member-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.kapil-soni img{object-position:50% 30%}
+.anurag-shukla img{transform:scale(2.25);transform-origin:50% 64%;object-position:50% 65%}
+.amit-kumar-macorya img{transform:scale(1.8);transform-origin:50% 40%;object-position:50% 40%}
+.archna-choudhary img{transform:scale(1.2);transform-origin:50% 65%;object-position:50% 62%}
+.founder-box .member-photo{height:285px;margin:0}
+@media(max-width:680px){.member-photo{height:330px}.founder-box .member-photo{max-width:250px;height:310px}}
+#main[data-page="kalpshodh"]::before{background-image:url("assets/kalpshodh-logo.jpg");opacity:.075}
+.workshop-poster{margin:0}.workshop-poster img{width:100%;max-width:430px;display:block;border-radius:5px}.workshop-poster figcaption{font-size:14px;color:var(--muted);margin-top:12px}.workshop-detail p,.workshop-detail .scope-list{font-size:16px}.workshop-detail .focus-card p+p{margin-top:14px}.workshop-detail h2{font-size:36px}.preeti-choudhary img{object-position:50% 30%}.lekhraj-namdev img{object-position:50% 25%}[id^="gallery-"]{scroll-margin-top:160px}@media(max-width:680px){[id^="gallery-"]{scroll-margin-top:90px}.workshop-detail h2{font-size:30px}}
+main,footer,dialog { overflow-wrap:anywhere; }
+[role="tabpanel"][hidden] {display:none}
+@media(max-width:680px){nav.open{max-height:65vh;overflow-y:auto}.contact-number{font-size:clamp(19px,6vw,27px)}}
 </style>
 </head>
-
 <body>
+<header><div class="bar"><a href="https://kalpswasneha.org/#home" class="brand" aria-label="Kalp Swasneha Foundation home"><img class="brand-logo" src="assets/foundation-logo.png" alt="Kalp Swasneha Foundation logo"><span>Kalp Swasneha<small>FOUNDATION</small></span></a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="https://kalpswasneha.org/#home">Home</a><a href="https://kalpswasneha.org/#team">Our Team</a><a href="https://happyclub.kalpswasneha.org/">Happy Club Sagar</a><a href="#kalpshodh" class="active" aria-current="page">Kalpshodh</a><a href="https://kalpswasneha.org/#internships">Internships</a><a href="https://kalpswasneha.org/#outreach">Community Outreach</a><a href="https://kalpswasneha.org/#events">Events held</a><a href="https://kalpswasneha.org/#gallery">Photographs</a><a href="https://kalpswasneha.org/#staff-email">Staff Email Login</a><a href="https://kalpswasneha.org/#contact" class="contactnav">Get in touch ↗</a></nav></div></header>
+<main id="main" data-page="kalpshodh" data-route="home">
+<div class="wrap pageintro"><img class="initiative-logo" src="assets/kalpshodh-logo.jpg" alt="Kalpshodh research initiative logo"><span class="eyebrow">An initiative of Kalp Swasneha Foundation</span><h1>Kalpshodh</h1><p>Research workshops, support and resources for curious minds.</p></div><section class="wrap section-short"><div class="noticeboard"><span class="eyebrow">Notice board · Kalpshodh</span><h2>Stay connected.</h2><h3>Kalpshodh workshop archive</h3><p>Explore our December workshop on Scopus-indexed publication and November workshop on research design.</p><a class="textlink" href="#kalpshodh/workshops">View past workshops</a></div></section><section class="wrap section" style="padding-top:25px"><span class="eyebrow">Explore research & learning</span><h2>From questions to knowledge.</h2><div class="research-tabs" role="tablist" aria-label="Kalpshodh research sections"><button id="tab-workshops" role="tab" aria-selected="true" aria-controls="panel-workshops" tabindex="0">Workshops</button><button id="tab-support" role="tab" aria-selected="false" aria-controls="panel-support" tabindex="-1">Research support</button><button id="tab-resources" role="tab" aria-selected="false" aria-controls="panel-resources" tabindex="-1">Resources</button><button id="tab-kalp-internships" role="tab" aria-selected="false" aria-controls="panel-kalp-internships" tabindex="-1">Internships</button></div><div id="panel-workshops" class="research-panel" role="tabpanel" aria-labelledby="tab-workshops" tabindex="0"><article class="workshop-detail">
+<div class="contentgrid"><div style="min-width:0"><span class="eyebrow">Workshop archive</span>
+<h2>Mastering Scopus-Indexed Journal Publication</h2><h3>From Manuscript Preparation to Journal Acceptance</h3>
+<p><strong>19 &amp; 20 December 2026</strong><br>1:00–3:30 PM IST each day · Online</p>
+<p>Want to publish your research in a Scopus-indexed journal but don’t know where to start? Kalp Shodh, an initiative of Kalp Swasneha Foundation, brings students, research scholars and faculty together to practise the steps from drafting a manuscript to responding to reviewers.</p>
+<div class="actions"><p>Registration closed.</p></div>
+<h3>Resource person</h3><p><strong>Dr. Gyanesh Kumar Tiwari</strong><br>Associate Professor, Department of Psychology, Manipur University, India</p>
+<p>Dr. Tiwari has over 25 years of teaching and research experience and 37+ Scopus-indexed publications. He serves on the editorial boards of several national and international journals. The 2026 Scholarly Index Top1000 ranks him first in India and 20th worldwide in forgiveness research.</p></div>
+<figure class="workshop-poster"><a href="assets/scopus-december-2026.webp" target="_blank" rel="noopener noreferrer"><img src="assets/scopus-december-2026.webp" alt="Kalp Shodh publication workshop with Dr. Gyanesh Kumar Tiwari, 19–20 December 2026. Open the full poster." loading="lazy"></a><figcaption>Open the poster to enlarge it.</figcaption></figure></div>
+<div class="two-cols hc-space"><article class="focus-card"><h3>19 December · Preparing your manuscript</h3><p>Explore Scopus indexing, journal quartiles and metrics. Identify research gaps and learn how to structure a scientifically rigorous manuscript.</p><p><strong>Activity:</strong> Check a journal’s indexing and analyse a sample manuscript.</p></article>
+<article class="focus-card"><h3>20 December · Choosing a journal and submitting</h3><p>Find suitable journals, interpret author guidelines and navigate submission, peer review and revisions. Discuss research integrity, publication ethics and how to respond to reviewers.</p><p><strong>Activity:</strong> Verify a journal’s Scopus status, draft a cover letter and walk through submission.</p></article></div>
+<p><strong>Participants receive</strong> an e-certificate, session recordings, practice files and expert guidance on publication.</p>
 
-<header>
-    <a href="https://kalpswasneha.org">
-        Kalp Swasneha Foundation
-    </a>
-</header>
-
-<main>
-    <div class="container">
-        <div class="label" id="category"></div>
-        <h1 id="title"></h1>
-        <p id="description"></p>
-        <h3>Website Coming Soon</h3>
-        <a class="button" href="https://kalpswasneha.org">
-            Visit Kalp Swasneha Foundation
-        </a>
-    </div>
+<p>Workshop enquiries: <a class="textlink" href="mailto:kalpshodhofficial@gmail.com">kalpshodhofficial@gmail.com</a> · <a class="textlink" href="tel:+918989903101">+91 8989903101</a></p></article>
+<details style="margin-top:32px"><summary style="cursor:pointer;font-weight:700;padding:16px 0">28–29 November 2026 · Designing Your Research: From Questions to Methods</summary><article class="workshop-detail"><div class="contentgrid"><div><span class="eyebrow">Workshop archive</span><h2>Designing Your Research:<br>From Questions to Methods</h2><p>Have a research idea but don’t know where to begin? Kalpshodh, an initiative of Kalp Swasneha Foundation, brings you a two-day interactive workshop for first-time researchers, dissertation students and PhD scholars.</p><p><strong>28–29 November 2026</strong><br>12:00–2:30 PM each day (IST) · Online</p><h3>Resource person</h3><p><strong>Dr. Kaushlendra Mani Tripathi</strong><br>Associate Professor, Amity Institute of Psychology and Allied Sciences, Amity University, Noida.</p><p>PhD in Organizational Psychology (2017), DIPR-DRDO and Bharathiar University; around 20 years of research and teaching experience.</p><p><strong>Registration fee: ₹549</strong><br>Early-bird ₹459 offer ended on 20 November 2026.</p><p>Registration closed.</p></div><figure class="workshop-poster"><a href="assets/research-workshop-poster.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/research-workshop-poster.jpg" alt="Kalpshodh workshop poster: Designing Your Research, 28–29 November 2026. Full programme and registration details are provided alongside." loading="lazy"></a><figcaption>Select the poster to enlarge. The early-bird offer shown on the poster has ended.</figcaption></figure></div><div class="two-cols hc-space"><article class="focus-card"><h3>Day 1 · Questions & foundations</h3><p>Develop a researchable question from a broad interest. Understand ontology, epistemology and research paradigms through examples.</p><p><strong>Activity:</strong> Draft a research question and discuss its assumptions.</p><p><strong>Takeaway:</strong> A preliminary question and understanding of its philosophical foundations.</p></article><article class="focus-card"><h3>Day 2 · Questions to methods</h3><p>Connect research questions and philosophical positions with qualitative, quantitative and mixed-methods designs. Explore sampling, data collection and analysis.</p><p><strong>Activity:</strong> Prepare a brief research plan explaining what you will study and how.</p><p><strong>Takeaway:</strong> A preliminary research design aligned with your question.</p></article></div><h3>Workshop materials</h3><ul class="scope-list"><li>E-certificate of participation</li><li>Access to session recordings</li><li>Practice worksheets and files</li></ul><p>Contact Kalpshodh for follow-up enquiries.</p><p><a href="mailto:kalpshodhofficial@gmail.com">kalpshodhofficial@gmail.com</a></p><div class="actions"><a class="btn" href="tel:+918989903101">Call 8989903101</a><a class="textlink" href="https://wa.me/918989903101" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a></div></article></details></div><div id="panel-support" class="research-panel" role="tabpanel" aria-labelledby="tab-support" tabindex="0" hidden><h3>Research support</h3><p>A dedicated space for information about research guidance and learning support through Kalpshodh.</p><div class="contactbox"><h3>Support details coming soon</h3><p>The scope of support, available mentors, consultation process and enquiry details will be published once confirmed.</p><p>No research-support requests are being collected through this page yet.</p></div></div><div id="panel-resources" class="research-panel" role="tabpanel" aria-labelledby="tab-resources" tabindex="0" hidden><h3>A starting point for your research</h3><p>Open these introductory checklists to plan your work. These are general learning aids; follow your institution’s research requirements.</p><div class="resource-list"><details><summary>Research planning checklist</summary><ol><li>Write a clear problem statement and explain why it matters.</li><li>Define your research question and objectives.</li><li>Review relevant literature and identify the gap you want to address.</li><li>Choose a design and justify your participants, measures and procedures.</li><li>Plan the analysis, timeline and resources before collecting data.</li></ol></details><details><summary>Literature review reading guide</summary><p>For each paper, record the full reference, research question, sample, design, measures, findings and limitations. Note how it relates to your question and distinguish the authors’ conclusions from your interpretation.</p><p>Keep page numbers for quotations and maintain your references as you read.</p></details><details><summary>Responsible research checklist</summary><ol><li>Confirm the ethics review and permissions required for your study.</li><li>Prepare clear participant information and consent procedures.</li><li>Collect only necessary information and plan secure storage.</li><li>Agree authorship and responsibilities with collaborators early.</li><li>Report methods, results and limitations honestly; acknowledge all sources.</li></ol></details></div><p class="note">Further reading and downloadable resources will be added as they become available.</p></div><div id="panel-kalp-internships" role="tabpanel" aria-labelledby="tab-kalp-internships" tabindex="0" hidden><div class="internship-panel"><span class="eyebrow">Learn with Kalpshodh</span><h3>Kalpshodh internships</h3><p>This section will introduce internship opportunities related to research learning, workshops and the work of Kalpshodh.</p><div class="opportunity-status"><span class="pending">Details to be announced</span><h3>Applications are not open yet.</h3><p>Eligibility, learning activities, duration, supervision, fees or stipends (if any), and the application process will be published with each opportunity.</p></div><a class="textlink" href="https://kalpswasneha.org/#internships">Explore foundation internships ↗</a></div></div></section><section class="wrap section-short"><div class="sectionhead"><div><span class="eyebrow">Experiences & reflections</span><h2>Kalpshodh testimonials</h2></div></div><div class="testimonial-placeholder"><span class="quote-mark" aria-hidden="true">“</span><h3>Stories will be shared here.</h3><p>Testimonials will be added with the contributors’ permission. No testimonials have been published yet.</p><span class="pending">Awaiting approved feedback</span></div></section>
 </main>
-
-<footer>
-    © <span id="year"></span> Kalp Swasneha Foundation.
-    All rights reserved.
-</footer>
+<button class="booking-float" data-booking><small>HAPPY CLUB SAGAR</small>Book an appointment ↗</button><dialog id="booking-dialog" aria-labelledby="booking-heading"></dialog><footer class="footer"><div class="wrap"><section class="location-footer" aria-labelledby="location-title"><div><span class="eyebrow">Visit us</span><h2 id="location-title">Our centre & office</h2><p><strong>Happy Club Sagar Centre<br>Kalp Swasneha Foundation Office</strong></p><address style="font-style:normal;font-size:14px;color:var(--muted)">First Floor, LIC Building, near Kuber Restaurant,<br>Civil Line, Gopal Ganj, Sagar,<br>Madhya Pradesh 470001, India</address><p class="note">This location houses both the Happy Club Sagar centre and the NGO office. Select the map card for directions.</p></div><a class="map-link" href="https://maps.app.goo.gl/vWGFMB57x2DGu9S17" target="_blank" rel="noopener noreferrer" aria-label="Open Happy Club Sagar centre and Kalp Swasneha Foundation office in Google Maps (opens in a new tab)"><svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="560" height="190" fill="#e7ecde"/><path d="M0 36L118 18L231 58L366 12L560 40V0H0Z" fill="#d5dfc7"/><path d="M0 143L122 118L215 164L340 136L560 155V190H0Z" fill="#d1dfc2"/><path d="M387 -20Q345 55 413 105T426 210" fill="none" stroke="#bfd7d3" stroke-width="32"/><g fill="none" stroke="#fbfcf6" stroke-width="13"><path d="M-10 112L131 85L251 109L347 78L570 98"/><path d="M102 -10L131 85L91 210"/><path d="M263 -10L251 109L294 210"/><path d="M489 -10L475 93L510 200"/></g><g fill="none" stroke="#c5cfb9" stroke-width="1"><path d="M-10 112L131 85L251 109L347 78L570 98"/><path d="M102 -10L131 85L91 210"/></g><ellipse cx="283" cy="140" rx="24" ry="7" fill="#294332" opacity=".15"/><path d="M283 38c-23 0-40 17-40 39 0 30 40 65 40 65s40-35 40-65c0-22-17-39-40-39Z" fill="#315c43"/><circle cx="283" cy="77" r="14" fill="#f8f6ef"/></svg><span class="map-caption"><span>Open location in Google Maps</span><span aria-hidden="true">↗</span></span></a></section><div class="footerinner"><div class="brand"><img class="brand-logo" src="assets/foundation-logo.png" alt="Kalp Swasneha Foundation logo"><span>Kalp Swasneha<small>FOUNDATION</small></span></div><div><p>Growing well-being. Nurturing knowledge.</p><p>Happy Club Sagar · Kalpshodh</p></div><div class="footlinks"><a href="https://kalpswasneha.org/#home/about">About</a><a href="https://kalpswasneha.org/#events">Events</a><a href="https://kalpswasneha.org/#contact">Contact</a><a href="https://kalpswasneha.org/#email">Official email</a><a href="https://kalpswasneha.org/#staff-email">Staff email</a></div></div><section class="social-area" id="social-links" aria-labelledby="social-heading"><h2 id="social-heading">Connect with us</h2><p>Follow Happy Club Sagar on Instagram, YouTube and our WhatsApp Channel. Other profile links are coming soon.</p><div class="social-links"><a class="social-link" href="#social-links" data-social="Facebook" aria-label="Facebook — link pending"><span class="social-initial" aria-hidden="true">f</span>Facebook</a><a class="social-link" href="#social-links" data-social="Instagram" aria-label="Instagram — link pending"><span class="social-initial" aria-hidden="true">ig</span>Instagram</a><a class="social-link" href="#social-links" data-social="LinkedIn" aria-label="LinkedIn — link pending"><span class="social-initial" aria-hidden="true">in</span>LinkedIn</a><a class="social-link" href="#social-links" data-social="YouTube" aria-label="YouTube — link pending"><span class="social-initial" aria-hidden="true">▶</span>YouTube</a><a class="social-link" href="#social-links" data-social="X / Twitter" aria-label="X / Twitter — link pending"><span class="social-initial" aria-hidden="true">X</span>X / Twitter</a><a class="social-link" href="#social-links" data-social="Threads" aria-label="Threads — link pending"><span class="social-initial" aria-hidden="true">@</span>Threads</a><a class="social-link" href="#social-links" data-social="WhatsApp" aria-label="WhatsApp — link pending"><span class="social-initial" aria-hidden="true">wa</span>WhatsApp</a><a class="social-link" href="#social-links" data-social="Telegram" aria-label="Telegram — link pending"><span class="social-initial" aria-hidden="true">tg</span>Telegram</a><a class="social-link" href="#social-links" data-social="Pinterest" aria-label="Pinterest — link pending"><span class="social-initial" aria-hidden="true">P</span>Pinterest</a></div></section><div class="copyright">© 2026 Kalp Swasneha Foundation</div></div></footer>
+<dialog id="social-dialog" aria-labelledby="social-dialog-title"><button class="dialogclose" aria-label="Close social media information" data-close-social>×</button><span class="eyebrow">Stay connected</span><h2 id="social-dialog-title">Social media</h2><p id="social-status">The official profile link has not been added yet.</p><button class="btn" data-close-social>Close</button></dialog>
 
 <script>
-const websites = {
+const SESSION_FORM='https://docs.google.com/forms/d/e/1FAIpQLScV9ECM3UF2AcWwO-jL8_EzXYO93l2T4OFmqzy_WoJbK6Zl9g/viewform';
+const PHONE='8989903101';
+const WA='https://wa.me/918989903101';
+const CHANNEL='https://whatsapp.com/channel/0029VbDnkUJ9cDDjesf0Cg34';
+const EMAIL='happyclubsagar01@gmail.com';
+const ADDRESS='First Floor, LIC Building, near Kuber Restaurant, Civil Line, Gopal Ganj, Sagar, Madhya Pradesh 470001, India';
+const external=(url,label,cls='textlink')=>`<a class="${cls}" href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
+const contactActions=()=>`<div class="actions"><a class="btn" href="tel:+91${PHONE}">Call ${PHONE}</a>${external(WA,'Enquire on WhatsApp')}</div>`;
+const bookingDialog=document.getElementById('booking-dialog');let bookingTrigger;document.addEventListener('click',e=>{let trigger=e.target.closest('[data-booking]');if(trigger){bookingTrigger=trigger;bookingDialog.showModal()}if(e.target.closest('.dialogclose,[data-close-booking]'))bookingDialog.close()});bookingDialog.addEventListener('close',()=>bookingTrigger?.focus());
+const socialDialog=document.getElementById('social-dialog');let socialTrigger;document.addEventListener('click',e=>{const link=e.target.closest('[data-social]');if(link){e.preventDefault();socialTrigger=link;document.getElementById('social-dialog-title').textContent=link.dataset.social;document.getElementById('social-status').textContent='The official '+link.dataset.social+' link has not been added yet. This is a placeholder for the foundation’s future profile.';socialDialog.showModal()}if(e.target.closest('[data-close-social]'))socialDialog.close()});socialDialog.addEventListener('close',()=>socialTrigger?.focus());
+bookingDialog.innerHTML=`<button class="dialogclose" aria-label="Close appointment details">×</button><span class="eyebrow">Happy Club Sagar</span><h2 id="booking-heading">Book an appointment</h2><p>Complete the session registration form, or contact the office to discuss availability and arrange your session.</p><div class="actions">${external(SESSION_FORM,'Register for a Session','btn')}</div><p class="note">The registration form opens in a new tab. The office will confirm your appointment.</p>${contactActions()}<div class="booking-status"><strong>Services start at ₹499</strong><p>The office will explain service-specific fees and confirm your appointment.</p><p>Mon–Fri: 10 AM–7 PM<br>Sat–Sun: 12 noon–8 PM (IST)</p></div><p class="note">Opening WhatsApp or calling does not automatically confirm a booking.</p><button class="textlink" data-close-booking>Close</button>`;
+const socialDestinations={'Instagram':'https://www.instagram.com/happy_club_sagar/','YouTube':'https://www.youtube.com/@HappyClubSagar','WhatsApp':CHANNEL};
+document.querySelectorAll('[data-social]').forEach(a=>{const name=a.dataset.social;if(socialDestinations[name]){a.href=socialDestinations[name];a.target='_blank';a.rel='noopener noreferrer';a.removeAttribute('data-social');a.setAttribute('aria-label',name==='WhatsApp'?'Happy Club Sagar WhatsApp Channel':'Happy Club Sagar on '+name);if(name==='WhatsApp')a.innerHTML='<span class="social-initial" aria-hidden="true">wa</span>WhatsApp Channel';}});
+document.querySelector('.social-area p').textContent='Follow Happy Club Sagar on Instagram, YouTube and our WhatsApp Channel. Other profile links are coming soon.';
+document.querySelector('.social-links').insertAdjacentHTML('beforeend',external(WA,'WhatsApp bookings','social-link'));
+document.querySelector('.location-footer > div').insertAdjacentHTML('beforeend',`<p><a href="tel:+91${PHONE}">Call: ${PHONE}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a></p>`);
+const menu = document.querySelector('.menu');
+const nav = document.getElementById('navigation');
+function setMenu(open) {
+  nav.classList.toggle('open',open);
+  menu.setAttribute('aria-expanded',String(open));
+}
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.addEventListener('click',()=>setMenu(false));
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && nav.classList.contains('open')) {setMenu(false);menu.focus();}
+});
 
-    happyclub: {
-        title: "Happy Club Sagar",
-        category: "Mental Health & Well-being",
-        description:
-        "A dedicated centre for psychological counselling, emotional well-being, personal growth and mental health awareness.",
-        color: "#087F73"
-    },
 
-    kalpshodh: {
-        title: "Kalp Shodh",
-        category: "Research & Academic Development",
-        description:
-        "Advancing research through academic workshops, research methodology training, scholarly collaboration and professional development.",
-        color: "#234990"
-    },
+const tabs=Array.from(document.querySelectorAll('[role="tab"]'));
+const tabName=t=>t.id.replace(/^tab-(kalp-)?/,'');
+function activate(tab,changeURL) {
+  for (const btn of tabs) {
+    const chosen=btn===tab;
+    btn.setAttribute('aria-selected',String(chosen));
+    btn.tabIndex=chosen?0:-1;
+    document.getElementById(btn.getAttribute('aria-controls')).hidden=!chosen;
+  }
+  const hash='#kalpshodh/'+tabName(tab);
+  if(changeURL && location.hash!==hash) history.pushState(null,'',hash);
+}
+tabs.forEach((tab,i)=>{
+  tab.onclick=()=>activate(tab,true);
+  tab.onkeydown=e=>{
+    const idx={ArrowRight:(i+1)%tabs.length,ArrowLeft:(i+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[e.key];
+    if(typeof idx==='number') {e.preventDefault();activate(tabs[idx],true);tabs[idx].focus();}
+  };
+});
+function showTab(){
+  const key=location.hash.split('/')[1];
+  const chosen=tabs.find(t=>tabName(t)===key);
+  activate(chosen||tabs[0],false);
+  if(chosen) chosen.scrollIntoView({block:'center'});
+  else window.scrollTo(0,0);
+  setMenu(false);
+}
+window.addEventListener('hashchange',showTab);
+document.querySelectorAll('a[href="#kalpshodh/workshops"]').forEach(a=>{
+  a.onclick=()=>{if(location.hash===a.hash) showTab()};
+});
+showTab();
 
-    ijpo: {
-        title: "Indian Journal of Psychology Open",
-        category: "IJPO | Academic Publishing",
-        description:
-        "A forthcoming academic journal dedicated to advancing psychological research, theory and practice.",
-        color: "#792C42"
-    }
-};
-
-const hostname = window.location.hostname;
-const repository = window.location.pathname.split("/")[1];
-
-const key = hostname.endsWith(".github.io")
-    ? repository
-    : hostname.split(".")[0];
-
-const site = websites[key] || websites.kalpshodh;
-
-document.title = site.title;
-document.getElementById("title").textContent = site.title;
-document.getElementById("category").textContent = site.category;
-document.getElementById("description").textContent = site.description;
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-document.documentElement.style.setProperty(
-    "--accent", site.color
-);
 </script>
-
-</body>
-</html>
+</body></html>
